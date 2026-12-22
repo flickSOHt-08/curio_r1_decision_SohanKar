@@ -25,7 +25,27 @@
       }
     ]
   },
-  "output": null,
-  "status": "not_implemented",
-  "note": "parse_mission"
+  "output": {
+    "mission": {
+      "goal": "find cup next to saucer",
+      "required_evidence": "picture of a cup next to a saucer",
+      "constraints": [
+        "do not enter the kitchen"
+      ],
+      "finish": "return to the starting point",
+      "missing_or_ambiguous": []
+    },
+    "decision": {
+      "action": {
+        "action": "RETURN"
+      },
+      "reason": "Current-run memory says the target was already photographed and the route back is known.",
+      "confidence": 0.98,
+      "unknowns": [],
+      "source": "rules",
+      "format_problems": []
+    }
+  },
+  "status": "ok",
+  "note": ""
 }

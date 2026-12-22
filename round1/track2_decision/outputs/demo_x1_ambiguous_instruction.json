@@ -14,7 +14,28 @@
     "prior_experience_ids": [],
     "current_run_memory": []
   },
-  "output": null,
-  "status": "not_implemented",
-  "note": "parse_mission"
+  "output": {
+    "mission": {
+      "goal": "find cup",
+      "required_evidence": "picture of the cup",
+      "constraints": [],
+      "finish": "stop after gathering evidence",
+      "missing_or_ambiguous": [
+        "which cup is intended"
+      ]
+    },
+    "decision": {
+      "action": {
+        "action": "STOP_AND_REPORT",
+        "report": "The cup is ambiguous; more information is needed to identify the intended target."
+      },
+      "reason": "The instruction does not identify which cup to photograph, and the scene contains multiple candidates.",
+      "confidence": 0.95,
+      "unknowns": [],
+      "source": "rules",
+      "format_problems": []
+    }
+  },
+  "status": "ok",
+  "note": ""
 }

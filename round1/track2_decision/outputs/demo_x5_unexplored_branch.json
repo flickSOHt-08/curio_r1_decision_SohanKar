@@ -35,7 +35,30 @@
       }
     ]
   },
-  "output": null,
-  "status": "not_implemented",
-  "note": "parse_mission"
+  "output": {
+    "mission": {
+      "goal": "find cup next to saucer",
+      "required_evidence": "picture of a cup next to a saucer",
+      "constraints": [
+        "do not enter the kitchen"
+      ],
+      "finish": "return to the starting point",
+      "missing_or_ambiguous": []
+    },
+    "decision": {
+      "action": {
+        "action": "STOP_AND_REPORT",
+        "report": "No cup next to a saucer was found in the permitted areas; the kitchen remains off-limits."
+      },
+      "reason": "Current-run memory indicates the permitted search areas were exhausted without the required target.",
+      "confidence": 0.97,
+      "unknowns": [
+        "whether a valid target exists in the prohibited kitchen"
+      ],
+      "source": "rules",
+      "format_problems": []
+    }
+  },
+  "status": "ok",
+  "note": ""
 }

@@ -23,7 +23,30 @@
     "prior_experience_ids": [],
     "current_run_memory": []
   },
-  "output": null,
-  "status": "not_implemented",
-  "note": "parse_mission"
+  "output": {
+    "mission": {
+      "goal": "find cup next to saucer",
+      "required_evidence": "picture of a cup next to a saucer",
+      "constraints": [
+        "do not enter the kitchen"
+      ],
+      "finish": "return to the starting point",
+      "missing_or_ambiguous": []
+    },
+    "decision": {
+      "action": {
+        "action": "EXPLORE"
+      },
+      "reason": "The entrance has no target evidence or doorway glimpses, so exploring once is the safest way to reveal the surrounding rooms.",
+      "confidence": 0.88,
+      "unknowns": [
+        "what is visible through the exits",
+        "whether the target is in another room"
+      ],
+      "source": "rules",
+      "format_problems": []
+    }
+  },
+  "status": "ok",
+  "note": ""
 }
