@@ -1,14 +1,15 @@
-# Agent setup
+# Agent Setup
 
-## Tools
-- Agent and model: GitHub Copilot Free (Agent mode in VS Code)
-- Editor and extensions: VS Code (Python extension)
-- Python version: Python 3.15.3 (macOS)
+## Tooling
+- **AI Coding Agent:** GitHub Copilot (Agent mode)
+- **Model:** Copilot Fusion (`mai-code-2-flash`)
+- **Editor:** Visual Studio Code
+- **Extensions:** GitHub Copilot, GitHub Copilot Chat, Python
+- **Custom Agent Instructions:** None used
 
-## Recreate the environment
-Exact commands, from a fresh clone:
-
-python3 -m pip install -r requirements.txt
-python3 smoke_test.py
-cd round1/track2_decision
-python3 starter/run_demos.py
+## Environment Setup
+1. Install Python 3.10 or newer.
+2. Clone this repository and move into the project folder:
+   ```bash
+   git clone <your-repo-url>
+   cd <your-repo-folder>
